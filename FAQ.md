@@ -74,10 +74,10 @@ RewriteRule . index.php [L]
 11. At this time, in path-based installs you cannot remove the `/blog` slug without manual configuration to the network options in a non-obvious place. Make sure your permalinks are set as wanted with custom structure (e.g. `/articles/%postname%`) or you can [remove the `/blog`](https://isabelcastillo.com/remove-blog-slug-multisite) which is not recommended.
 12. Update your database dump once you have created network and added sub blogs with `$ make db-commit`. Remember to commit all your changes.
 
-## In production my WordPress home is located in a subdir (e.g. {{production-url}}/myhome). How to make it work?
+## In production my WordPress home is located in a subdir (e.g. mysite.com/myhome). How to make it work?
 
 1. In wp-config.php
-   - Change `define('WP_SITEURL', '{{production-url}}/wp');` to `define('WP_SITEURL', '{{production-url}}/myhome/wp');`
+   - Change `define('WP_SITEURL', 'mysite.com/wp');` to `define('WP_SITEURL', 'mysite.com/myhome/wp');`
    - Change `define('WP_CONTENT_URL', 'https://' . $_SERVER['HTTP_HOST'] . '/wp-content');` to `define('WP_CONTENT_URL', 'https://' . $_SERVER['HTTP_HOST'] . '/myhome/wp-content');`
    - Change `define('ABSPATH', dirname( __FILE__ ) . '/wp/');` to `define('ABSPATH', dirname( __FILE__ ) . '/myhome/wp/');`
    - If using WPMS change `define('PATH_CURRENT_SITE', getenv('WORDPRESS_ENV') == 'development' ? '/' : '/');` to `define('PATH_CURRENT_SITE', getenv('WORDPRESS_ENV') == 'development' ? '/' : '/myhome/');`
