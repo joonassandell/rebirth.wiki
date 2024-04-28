@@ -1,4 +1,4 @@
-# About plugins
+## About plugins
 
 If you're using caching or optimization plugins such as [Autoptimize](https://wordpress.org/plugins/autoptimize/) or [W3 Total Cache](https://wordpress.org/plugins/w3-total-cache/) you should disable locally because they might create issues with CORS and Vite etc.
 
