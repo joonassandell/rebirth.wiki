@@ -1,4 +1,4 @@
-Rebirth used to be "a starting point with HTML, CSS and JavaScript recipes you can copy and paste into your apps" but has since evolved to being just a WordPress boilerplate.
+Rebirth used to be _"a starting point with HTML, CSS and JavaScript recipes you can copy and paste into your apps"_ but has since evolved to being just a WordPress boilerplate.
 
 Rebirth consisted of a collection of libraries: `rebirth-ui`, `generator-rebirth` (CLI/Yeoman Generator), `rebirth-wordpress`, `rebirth-wordpress-project` and `rebirth-typo3-project` which made it possible to build varying types of projects. However, these libraries have since become outdated and there hasn't been time to develop them. In fact, even the current repository contains a bit of [outdated code](https://github.com/joonassandell/rebirth/issues).
 
